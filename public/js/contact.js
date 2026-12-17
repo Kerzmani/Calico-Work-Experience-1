@@ -1,6 +1,7 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
