@@ -1,3 +1,12 @@
+
+document.addEventListener('DOMContentLoaded', () => {
+  const startTimeFieldInput = document.getElementById('form_start_time');
+  if (startTimeFieldInput) {
+    startTimeFieldInput.value = Date.now();
+    console.log("Timestamp set to:", startTimeFieldInput.value)
+  }
+})
+
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
